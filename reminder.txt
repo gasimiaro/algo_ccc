@@ -1,0 +1,60 @@
+https://www.hackerrank.com/contests/algorithmix/challenges
+
+
+hamster code , 
+Mama watch ball bouncing
+Double Linear
+Zero shift
+Short walk
+Formule 1
+
+
+
+
+https://www.hackerrank.com/contests/algorithmix-finale/challenges
+
+
+Double Squares
+Trebuchet?! --- PART ONE
+Trebuchet?! --- PART TWO
+Num2Word 1
+Bigger is Greater
+Unfriendly Numbers
+
+
+https://www.hackerrank.com/contests/algorithmix-nextengen/challenges
+
+
+Manage Contest
+Mobile Keybord
+Rock Paper Scissors 10
+Area of a triangle 1
+Boîte de Nuit
+Algebraic simplification
+
+
+
+#miray
+https://www.hackerrank.com/contests/mapc-5445654898131387865/challenges
+
+
+Leaderboard
+Base Sum
+Matches
+The absolute digit letter Sequence
+
+
+https://www.hackerrank.com/contests/agmada-c2e-rnc-2022-2/challenges
+
+
+Riddle
+
+Aspect Ratio
+
+Multiples
+
+Wordle Checker
+
+Secret Messages of lovers
+
+Flight Duration
